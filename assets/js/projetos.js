@@ -294,13 +294,13 @@ function projetos(section) {
           <p>HTML - CSS - PHP</p>
         </div>
 
-        <div class="card">
-          <h3>Comanda Online</h3>
+  <div class="card">
+          <h3>Hotel Oscar</h3>
           <div class="img-wrapper">
-            <img src="./assets/images/projects/comanda.png" alt="Imagem do projeto." />
+            <img src="./assets/images/projects/hotel.png" alt="Imagem do projeto." />
             <div class="buttons">
               </a>
-              <a href="http://www.reisespesto.byethost24.com" target="_blank" title="Ver Projeto">
+              <a href="https:/olthoteis.com.br" target="_blank" title="Ver Projeto">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 24 24"
@@ -316,10 +316,11 @@ function projetos(section) {
             </div>
           </div>
           <p>
-           Comanda Online
+           Site para hotelaria com sistemas de reservas e checkout.
           </p>
-          <p>HTML - CSS - PHP</p>
+          <p>PHP - JS - SQL - API - CHECKOUT</p>
         </div>
+
 
 <div class="card">
           <h3>Nike clone</h3>
@@ -375,35 +376,7 @@ function projetos(section) {
           <p>WORDPRESS</p>
         </div>
 
-
-         <div class="card">
-          <h3>Hotel Oscar</h3>
-          <div class="img-wrapper">
-            <img src="./assets/images/projects/hotel.png" alt="Imagem do projeto." />
-            <div class="buttons">
-              </a>
-              <a href="https:/olthoteis.com.br" target="_blank" title="Ver Projeto">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 24 24"
-                  width="24"
-                  height="24"
-                >
-                  <path fill="none" d="M0 0h24v24H0z" />
-                  <path
-                    d="M12 3c5.392 0 9.878 3.88 10.819 9-.94 5.12-5.427 9-10.819 9-5.392 0-9.878-3.88-10.819-9C2.121 6.88 6.608 3 12 3zm0 16a9.005 9.005 0 0 0 8.777-7 9.005 9.005 0 0 0-17.554 0A9.005 9.005 0 0 0 12 19zm0-2.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-2a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"
-                  />
-                </svg>
-              </a>
-            </div>
-          </div>
-          <p>
-           Site para hotelaria com sistemas de reservas e checkout.
-          </p>
-          <p>PHP - JS - SQL - API - CHECKOUT</p>
-        </div>
-
-        
+   
         
         <div class="card">
           <h3>Em breve...</h3>
